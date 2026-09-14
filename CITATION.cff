@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use CAPPERI, please cite the software release and the associated article."
+title: "CAPPERI: Context-Aware data Preparation Pipelines through Explicit Reuse and human Interaction"
+type: software
+authors:
+  - family-names: Bartolini
+    given-names: Ilaria
+    orcid: "https://orcid.org/0000-0002-8074-1129"
+  - family-names: Patella
+    given-names: Marco
+    orcid: "https://orcid.org/0000-0003-2655-0759"
+version: 1.0.0
+repository-code: "https://github.com/mpatella/CAPPERI"
+url: "https://github.com/mpatella/CAPPERI"
+license: MIT
+keywords:
+  - data preparation
+  - pipeline composition
+  - context-aware systems
+  - human-in-the-loop
+  - workflow composition
+  - software architecture

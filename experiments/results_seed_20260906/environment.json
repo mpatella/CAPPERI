@@ -1,0 +1,17 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+  "processor": "",
+  "seed": 20260906,
+  "queries_per_size": 500,
+  "cold_repetitions": 3,
+  "sizes": [
+    100,
+    1000,
+    10000,
+    50000,
+    100000
+  ],
+  "depth": 4,
+  "active_level": 1
+}
